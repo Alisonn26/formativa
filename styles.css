@@ -1,0 +1,162 @@
+body {
+    margin: 0
+}
+.menu {
+    background-color: #465b75;
+    width: 1860px;
+    height: 320px;
+    color: white;
+}
+.menu_subtitulos {
+    text-align: right;
+    padding-right: 80px;
+    padding-top: 15px;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+    font-size: 12px;
+    margin: 0;
+}
+.menu img {
+    width: 200px;
+    padding-left: 60px;
+}
+.menu h1 {
+    font-size: 20px;
+    padding-top: 75px;
+    padding-left: 70px;
+}
+
+.seccion {
+    background-color: #ffffff;
+    border-color: #6a6f75;
+    border-style: solid;
+    width: 260px;
+    height: 440px;
+    margin: 20px;
+    text-align: justify;
+    margin-left: 150px;
+    margin-top: 40px;
+    border-width: 1px;
+}
+.seccion_subtitulos {
+    padding-left: 20px;
+    padding-top: 15px
+}
+.input {
+    margin-left: 20px;
+    background-color:rgb(238, 221, 221);
+    border-radius: 6px;
+    border: none;
+    padding: 2px;
+}
+.seccion_seleccionar {
+    background-color: rgb(238, 221, 221);
+    margin-left: 20px;
+    padding-right: 115px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 10px;
+    padding-bottom: 2px;
+    padding-top: 2px;
+}
+
+.productos {
+    background-color: white;
+    border-color: #6a6f75;
+    border-style: solid;
+    width: 700px;
+    height: 850px;
+    margin-left: 2px;
+    margin-top: 40px;
+    border-width: 1px;
+}
+.productos_subtitulo {
+    padding: 20px
+}
+.enlace_producto {
+    color: black;
+    text-decoration: none;
+    padding-left: 50px;
+}
+.enlace {
+    text-decoration: none;
+}
+.imagen_producto {
+    padding-left: 50px;
+}
+.descripcion_producto {
+    padding-left: 50px;
+}
+.sub_producto {
+    font-weight: bold;
+}
+.precio {
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+}
+.texto {
+    margin-top: 1px;
+}
+.layout {
+    display:flex;
+    background-color: #dee9f7;
+    height: 920px;
+}
+
+.footer {
+    background-color: #333333;
+    color: white;
+    display: flex;
+    height: 200px;
+    padding-left: 100px;
+    padding-right: 150px;
+}
+
+.footer_sub_1 {
+    font-size: 20px;
+    border-bottom: rgb(139, 130, 130);
+    border-style: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding-top: 20px;
+    display: block;
+    margin-right: 0;
+}
+.footer_sub_2 {
+    font-size: 20px;
+    border-bottom: rgb(139, 130, 130);
+    border-style: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding-top: 20px;
+    display: block;
+    margin-right: 0;
+}
+.footer_sub_3 {
+    font-size: 20px;
+    border-bottom: rgb(139, 130, 130);
+    border-style: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding-top: 20px;
+    display: block;
+    margin-right: 0;
+}
+.acerca {
+    display: block;
+    text-align: left;
+}
+.footer_descrip {
+    padding-right: 50px;
+}
+.enlace_footer {
+    color: white;
+    text-decoration: none;
+}
